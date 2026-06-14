@@ -2,7 +2,7 @@
 
 ## Student Information
 
-**Name:** Soheet Patil
+**Name:** Swaraj Jadhav
 
 ---
 
